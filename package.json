@@ -1,0 +1,31 @@
+{
+  "name": "hashbrownai-react-example",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "vite dev",
+    "deploy": "vite build && wrangler deploy"
+  },
+  "dependencies": {
+    "@hashbrownai/core": "0.2.3",
+    "@hashbrownai/openai": "0.2.3",
+    "@hashbrownai/react": "0.2.3",
+    "@hashbrownai/tool-javascript": "0.1.2",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "zustand": "^5.0.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.11.2",
+    "@cloudflare/workers-types": "^4.20250807.0",
+    "@types/node": "^24.2.0",
+    "@types/react": "19.1.9",
+    "@types/react-dom": "19.1.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.0",
+    "wrangler": "^4.28.1"
+  }
+}

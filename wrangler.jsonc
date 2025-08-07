@@ -1,0 +1,6 @@
+{
+  "name": "hashbrown-workers",
+  "compatibility_date": "2025-07-19",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "src/server.ts"
+}
